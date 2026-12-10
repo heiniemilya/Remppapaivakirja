@@ -1,16 +1,18 @@
-# React + Vite
+# Remppapäiväkirja
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Full-stack-verkkosovellus remonttien ja niihin liittyvien tietojen, kuvien sekä takuutodistusten hallintaan.
 
-Currently, two official plugins are available:
+## Live-demo
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Sovellus on testattavissa osoitteessa: https://remppapaivakirja.vercel.app/
 
-## React Compiler
+*(Huom: Käyttöliittymää ei ole vielä täysin optimoitu mobiililaitteille, joten sovellus toimii parhaiten tietokoneen selaimella. 
+Ilmaisen palvelintason vuoksi backend-palvelin myös nukahtaa käyttämättömänä, jolloin ensimmäinen tietojen haku voi kestää noin 30–50 sekuntia, ja palvelimen uudelleenkäynnistyessä tietokanta palautuu oletusdemoremontteihin.)*
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Ominaisuudet
 
-## Expanding the ESLint configuration
+Sovelluksessa voi selata tehtyjä remontteja, tarkastella niistä koostettuja tilastoja, lisätä uusia remontteja, muokata olemassa olevia tietoja sekä poistaa merkintöjä. Remontteihin on mahdollista liittää kuvia ja takuutodistus. Sovellus sisältää valmiin demokannan, joka alustuu automaattisesti tyhjään tietokantaan.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Käytetyt teknologiat
+
+Frontend on toteutettu Reactilla ja Vitellä ja julkaistu Verceliin. Backend on rakennettu Node.js:llä ja Expressillä, tietokantana toimii SQLite, ja palvelin on julkaistu Renderiin.
